@@ -1,0 +1,6 @@
+[project]
+name = "deterministic-gate"
+version = "0.1.0"
+description = "A zero-dependency deterministic pre-filter for JSONL events"
+requires-python = ">=3.10"
+license = { text = "MIT" }
