@@ -1,0 +1,5 @@
+{"entity_id":"sensor-1","version":1,"timestamp":"2026-12-23T09:00:00Z","state":{"online":false,"temperature":21}}
+{"entity_id":"sensor-1","version":1,"timestamp":"2026-12-23T09:00:00Z","state":{"online":false,"temperature":21}}
+{"entity_id":"sensor-1","version":2,"timestamp":"2026-12-23T09:01:00Z","state":{"online":true,"temperature":21}}
+{"entity_id":"sensor-1","version":2,"timestamp":"2026-12-23T09:01:00Z","state":{"online":true,"temperature":21}}
+{"entity_id":"sensor-2","version":1,"timestamp":"2026-12-23T09:02:00Z","state":{"online":true,"temperature":19}}
